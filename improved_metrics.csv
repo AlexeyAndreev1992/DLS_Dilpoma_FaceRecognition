@@ -1,0 +1,7 @@
+Metric,Value
+AUC_verification,0.7517676
+Optimal_threshold,0.6565925478935242
+Verification_accuracy,0.6902
+Few_shot_accuracy,0.2918918918918919
+Num_embeddings,4888.0
+Num_classes,994.0
